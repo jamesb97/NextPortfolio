@@ -4,6 +4,8 @@ node_modules/
 .next/
 out/
 
+public/images/deepfake_aqarp3.jpg
+
 .DS_Store
 **/.DS_Store
 **/._*
