@@ -140,4 +140,26 @@ export const projectsData = [
     gitUrl: "https://github.com/jamesb97/BeachResort",
     previewUrl: "https://reactbeachresort17.netlify.app/",
   },
+  {
+    id: 15,
+    title: "TensorFlow Object Detection",
+    description:
+      "A TensorFlow object detection model that detects objects in real time using COCO-SSD object detector algorithm. Built with Python, React,and TensorFlow.",
+    image:
+      "https://res.cloudinary.com/dppg3f01m/image/upload/v1797983359/object-detection_vtqrkb.png",
+    tag: ["All", "App"],
+    gitUrl: "https://github.com/jamesb97/TF-LinearAlgebra",
+    previewUrl: "/",
+  },
+  {
+    id: 16,
+    title: "Pocket Coach",
+    description:
+      "A web application that allows users to do a quick workout at home or at the gym. The workouts are curated by the user's fitness level and goals. Workouts include bodyweight exercises, strength training, and core exercises. Built with React for the frontend and Node.JS for the backend.",
+    image:
+      "https://res.cloudinary.com/dppg3f01m/image/upload/v1797984666/pop-workout_kdlrtn.png",
+    tag: ["All", "Web"],
+    gitUrl: "https://github.com/jamesb97/PopWorkout",
+    previewUrl: "https://quickfit-pocket-coach.lovable.app/",
+  },
 ];
